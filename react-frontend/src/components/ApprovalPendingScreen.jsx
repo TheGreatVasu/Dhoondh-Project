@@ -130,8 +130,8 @@ const ApprovalPendingScreen = () => {
                       </svg>
                       <p className="text-base sm:text-lg text-gray-600">
                         <span className="font-medium">Email:</span> 
-                        <a href="mailto:support@dhoondh.in" className="text-blue-600 hover:text-blue-800 transition-colors duration-200 ml-1">
-                          support@dhoondh.in
+                        <a href="mailto:operations@dhoondh.in" className="text-blue-600 hover:text-blue-800 transition-colors duration-200 ml-1">
+                          operations@dhoondh.in
                         </a>
                       </p>
                     </div>
@@ -141,8 +141,8 @@ const ApprovalPendingScreen = () => {
                       </svg>
                       <p className="text-base sm:text-lg text-gray-600">
                         <span className="font-medium">Phone:</span> 
-                        <a href="tel:+919876543210" className="text-blue-600 hover:text-blue-800 transition-colors duration-200 ml-1">
-                          +91 98765 43210
+                        <a href="tel:+918140243880" className="text-blue-600 hover:text-blue-800 transition-colors duration-200 ml-1">
+                          +91 81402 43880
                         </a>
                       </p>
                     </div>

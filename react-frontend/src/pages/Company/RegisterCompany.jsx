@@ -266,8 +266,17 @@ const RegisterCompany = () => {
                 <p className="text-sm text-gray-600">Join thousands of companies on Dhoondh</p>
               </div>
             </div>
-            <div className="text-sm text-gray-500">
-              Step {currentStep + 1} of {steps.length}
+            <div className="flex items-center gap-3">
+              <div className="text-sm text-gray-500">
+                Step {currentStep + 1} of {steps.length}
+              </div>
+              <Button
+                variant="outline"
+                onClick={() => navigate('/')}
+                className="text-sm px-3 py-2 border"
+              >
+                Back to Main
+              </Button>
             </div>
           </div>
         </div>

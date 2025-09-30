@@ -52,7 +52,7 @@ const mockJobs = {
       'Offer',
     ],
     contact: {
-      email: 'careers@dhoondh.com',
+      email: 'operations@dhoondh.in',
       recruiter: 'HR Team',
     },
   }

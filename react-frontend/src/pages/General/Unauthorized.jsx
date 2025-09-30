@@ -106,17 +106,17 @@ const Unauthorized = () => {
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3 justify-center">
                   <a 
-                    href="mailto:support@dhoondh.com" 
+                    href="mailto:operations@dhoondh.in" 
                     className="text-sm font-medium text-primary-teaGreen hover:text-primary-lightGreen transition-colors"
                   >
-                    support@dhoondh.com
+                    operations@dhoondh.in
                   </a>
                   <span className="hidden sm:inline text-gray-300">•</span>
                   <a 
-                    href="tel:+911234567890" 
+                    href="tel:+918140243880" 
                     className="text-sm font-medium text-primary-teaGreen hover:text-primary-lightGreen transition-colors"
                   >
-                    +91 12345 67890
+                    +91 81402 43880
                   </a>
                 </div>
               </div>

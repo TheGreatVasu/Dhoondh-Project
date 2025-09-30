@@ -4,10 +4,9 @@ import logoImage from '../../assets/logo-top-left.png';
 
 const Footer = () => {
   return (
-    <footer className="relative overflow-hidden bg-gradient-to-b from-primary-teaGreen/20 to-white dark:from-primary-teaGreen/30 dark:to-gray-900 border-t border-gray-100 dark:border-gray-700 transition-colors duration-300">
-      <div className="absolute -top-24 right-0 h-64 w-64 rounded-full bg-primary-lightGreen/30 blur-3xl" />
+    <footer className="relative overflow-hidden bg-gradient-to-r from-primary-teaGreen/10 via-white to-primary-lightGreen/10 dark:bg-gradient-to-b dark:from-primary-lightGreen/10 dark:via-gray-900 dark:to-gray-900 border-t border-gray-100 dark:border-gray-800 transition-colors duration-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
+        <div className="grid grid-cols-1 md:grid-cols-5 gap-10">
           {/* Company Info */}
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center mb-4">
@@ -36,7 +35,7 @@ const Footer = () => {
                 </svg>
               </a>
               {/* WhatsApp */}
-              <a href="https://wa.me/0000000000" className="text-gray-500 hover:text-primary-black transition-colors" aria-label="WhatsApp">
+              <a href="https://wa.me/918140243880" className="text-gray-500 hover:text-primary-black transition-colors" aria-label="WhatsApp">
                 <svg className="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M20.52 3.48A11.94 11.94 0 0012.06.03C5.64.03.45 5.22.45 11.64c0 2.05.54 4.05 1.57 5.82L.02 24l6.69-2.02a11.7 11.7 0 005.35 1.34h.01c6.43 0 11.62-5.19 11.62-11.61 0-3.1-1.21-6.02-3.17-8.23zM12.07 21.2h-.01a9.55 9.55 0 01-4.86-1.31l-.35-.2-3.97 1.2 1.18-3.86-.23-.36a9.6 9.6 0 01-1.45-5.23C2.38 6.41 6.45 2.34 12.06 2.34c2.57 0 4.98 1 6.8 2.82a9.53 9.53 0 012.8 6.78c0 5.61-4.57 10.26-10.59 9.26z"/>
                   <path d="M17.16 14.22c-.29-.14-1.72-.85-1.98-.95-.27-.1-.47-.14-.67.14-.2.29-.77.95-.94 1.15-.17.19-.35.21-.64.07-.29-.14-1.22-.45-2.33-1.44-.86-.77-1.44-1.72-1.6-2.01-.17-.29-.02-.45.12-.59.12-.12.29-.31.43-.46.15-.15.19-.26.29-.43.1-.19.05-.34-.02-.48-.07-.14-.67-1.62-.92-2.21-.24-.58-.48-.5-.67-.5l-.57-.01c-.2 0-.48.07-.73.34-.25.26-.96.94-.96 2.29s.98 2.66 1.12 2.85c.14.19 1.92 2.94 4.65 4.13.65.28 1.16.44 1.56.56.65.21 1.24.18 1.7.11.52-.08 1.72-.7 1.97-1.37.24-.67.24-1.23.17-1.37-.07-.14-.26-.22-.55-.36z"/>
@@ -51,58 +50,72 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Quick Links */}
+          {/* For Candidates */}
           <div>
-            <h3 className="text-lg font-semibold mb-4 text-primary-black dark:text-white">Quick Links</h3>
+            <h3 className="text-lg font-semibold mb-4 text-primary-black dark:text-white">For Candidates</h3>
             <ul className="space-y-2">
               <li>
-                <Link to="/" className="text-gray-600 dark:text-gray-300 hover:text-primary-black dark:hover:text-white transition-colors">
-                  Home
-                </Link>
+                <Link to="/jobs" className="text-gray-600 dark:text-gray-300 hover:text-primary-black dark:hover:text-white transition-colors">Browse Jobs</Link>
               </li>
               <li>
-                <Link to="/jobs" className="text-gray-600 dark:text-gray-300 hover:text-primary-black dark:hover:text-white transition-colors">
-                  Find Jobs
-                </Link>
+                <Link to="/user/profile" className="text-gray-600 dark:text-gray-300 hover:text-primary-black dark:hover:text-white transition-colors">Create Profile</Link>
               </li>
               <li>
-                <Link to="/about" className="text-gray-600 dark:text-gray-300 hover:text-primary-black dark:hover:text-white transition-colors">
-                  About Us
-                </Link>
+                <Link to="/user/dashboard" className="text-gray-600 dark:text-gray-300 hover:text-primary-black dark:hover:text-white transition-colors">Dashboard</Link>
               </li>
               <li>
-                <Link to="/contact" className="text-gray-600 dark:text-gray-300 hover:text-primary-black dark:hover:text-white transition-colors">
-                  Contact
-                </Link>
+                <Link to="/about" className="text-gray-600 dark:text-gray-300 hover:text-primary-black dark:hover:text-white transition-colors">About Us</Link>
               </li>
             </ul>
           </div>
 
-          {/* Support */}
+          {/* For Companies */}
           <div>
-            <h3 className="text-lg font-semibold mb-4 text-primary-black dark:text-white">Support</h3>
+            <h3 className="text-lg font-semibold mb-4 text-primary-black dark:text-white">For Companies</h3>
             <ul className="space-y-2">
               <li>
-                <Link to="/help" className="text-gray-600 dark:text-gray-300 hover:text-primary-black dark:hover:text-white transition-colors">
-                  Help Center
-                </Link>
+                <Link to="/company/register" className="text-gray-600 dark:text-gray-300 hover:text-primary-black dark:hover:text-white transition-colors">Register Company</Link>
               </li>
               <li>
-                <Link to="/privacy" className="text-gray-600 dark:text-gray-300 hover:text-primary-black dark:hover:text-white transition-colors">
-                  Privacy Policy
-                </Link>
+                <Link to="/company/dashboard" className="text-gray-600 dark:text-gray-300 hover:text-primary-black dark:hover:text-white transition-colors">Company Dashboard</Link>
               </li>
               <li>
-                <Link to="/terms" className="text-gray-600 dark:text-gray-300 hover:text-primary-black dark:hover:text-white transition-colors">
-                  Terms of Service
-                </Link>
+                <Link to="/company/jobs/create" className="text-gray-600 dark:text-gray-300 hover:text-primary-black dark:hover:text-white transition-colors">Post a Job</Link>
               </li>
               <li>
-                <Link to="/faq" className="text-gray-600 dark:text-gray-300 hover:text-primary-black dark:hover:text-white transition-colors">
-                  FAQ
-                </Link>
+                <Link to="/contact" className="text-gray-600 dark:text-gray-300 hover:text-primary-black dark:hover:text-white transition-colors">Contact Sales</Link>
               </li>
             </ul>
+          </div>
+
+          {/* Contact & Newsletter */}
+          <div>
+            <h3 className="text-lg font-semibold mb-4 text-primary-black dark:text-white">Stay in touch</h3>
+            <ul className="space-y-2 mb-4">
+              <li className="text-gray-600 dark:text-gray-300">Email: operations@dhoondh.in</li>
+              <li className="text-gray-600 dark:text-gray-300">Phone: +91 81402 43880</li>
+              <li className="text-gray-600 dark:text-gray-300">Address: Remote-first, India</li>
+            </ul>
+            <form
+              className="flex w-full max-w-sm items-center gap-2"
+              onSubmit={(e) => {
+                e.preventDefault();
+                // No-op subscription placeholder
+              }}
+            >
+              <input
+                type="email"
+                required
+                placeholder="Subscribe with your email"
+                className="flex-1 rounded-lg border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-800 px-3 py-2 text-sm text-gray-700 dark:text-gray-200 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-lightGreen"
+              />
+              <button
+                type="submit"
+                className="rounded-lg bg-primary-lightGreen px-4 py-2 text-sm font-semibold text-white hover:opacity-90 transition"
+              >
+                Subscribe
+              </button>
+            </form>
           </div>
         </div>
 
